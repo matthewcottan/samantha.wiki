@@ -1,3 +1,3 @@
 # Canonical Alts
 
-[Duffmantha]
+[[Duffmantha]]
