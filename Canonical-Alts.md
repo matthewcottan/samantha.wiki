@@ -1,3 +1,4 @@
 # Canonical Alts
 
-[[Duffmantha]]
+[[Samantha A]]
+[[Hilary Duffmantha]]
